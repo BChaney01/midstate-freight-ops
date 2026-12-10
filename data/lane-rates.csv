@@ -1,0 +1,6 @@
+lane_id,origin_terminal,destination_terminal,equipment_type,distance_miles,base_rate_usd,transit_days
+LN-101,Nashville TN,Atlanta GA,53ft Dry Van,250,685.00,1
+LN-102,Nashville TN,Louisville KY,53ft Dry Van,175,510.00,1
+LN-103,Memphis TN,Dallas TX,53ft Reefer,452,1340.00,1
+LN-104,Knoxville TN,Charlotte NC,Flatbed,230,720.00,1
+LN-105,Chattanooga TN,Indianapolis IN,53ft Dry Van,405,1090.00,1
