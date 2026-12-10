@@ -8,6 +8,7 @@ Ensure every tractor-trailer unit meets federal safety standards before departin
 2. **Cab & Controls:** Verify air brake pressure buildup, horn, wipers, and dashboard warning lights.
 3. **Exterior & Coupling:** Inspect tires, mudflaps, fifth-wheel locking jaws, and air/electrical lines.
 4. **Trailer & Cargo:** Confirm load securement, rear door, and all marker/brake lights.
+5. **Cold-Weather Check:** Drain moisture from primary and secondary air brake reservoirs when temperatures drop below 32F 
 
 ## Defect Reporting
 - Log minor non-safety issues in the yard maintenance queue.
